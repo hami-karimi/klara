@@ -1,11 +1,70 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101010" />
+    <title>Klara | Daily Tasks</title>
+    <link rel="stylesheet" href="./styles/cssreset.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script src="./scripts/app.js" defer></script>
+  </head>
+
+  <body>
+    <main class="app">
+      <header class="header">
+        <p class="date" id="date"></p>
+
+        <div class="heading">
+          <span class="eyebrow">YOUR DAILY ROUTINE</span>
+          <h1>Klara<span>.</span></h1>
+          <p class="subtitle">هر روز، یک قدم جلوتر.</p>
+        </div>
+      </header>
+
+      <section class="progress-section" id="progress-section">
+        <div class="progress-info">
+          <span>پیشرفت امروز</span>
+          <span id="progress-text">۰ از ۴</span>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+      </section>
+
+      <section class="tasks-section">
+        <div class="section-heading">
+          <h2 id="tasks-heading">برنامه امروز</h2>
+          <span>DAILY TASKS</span>
+        </div>
+
+        <div class="tasks-list" id="tasks-list"></div>
+
+        <div class="day-off" id="day-off" hidden>
+          <span class="day-off-icon">✳</span>
+          <h3>امروز تعطیله!</h3>
+          <p>استراحت کن و برای هفته بعد آماده شو.</p>
+        </div>
+      </section>
+
+      <section class="add-task-section" id="add-task-section">
+        <form id="add-task-form">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="تسک جدیدت رو بنویس..."
+            maxlength="80"
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="add-task-button">+</button>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <p>Small steps. Every day.</p>
+      </footer>
+    </main>
+  </body>
 </html>
